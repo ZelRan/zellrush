@@ -14,7 +14,7 @@
     {
       "version": "1.0.0",
       "name": "First Light",
-      "download": "https://zelran.github.io/zelrush/ZelRush-1.0-Windows.zip",
+      "download": "https://zelran.github.io/zellrush/ZelRush-1.0-Windows.zip",
       "platform": "windows",
       "released": "2026-12-15",
       "notes": "Build Windows initial."
