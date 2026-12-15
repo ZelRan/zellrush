@@ -12,6 +12,10 @@ For a bundled offline copy of the launcher and game, download [ZelRush 1.0.0](ht
 
 Open the [ZelRush public site](https://zelran.github.io/zelrush/). Choose the browser build under Versions and launch it.
 
+## Launcher username
+
+The launcher stores the chosen username on this Windows PC. It does not use a password or sync accounts between devices.
+
 ## Controls
 
 - `W A S D` or arrow keys: move
