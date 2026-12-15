@@ -4,13 +4,13 @@
 
 ## Download the launcher and install a version
 
-Download [ZelRush Launcher for Windows](https://zelran.github.io/zelrush/ZelRushLauncher-Setup-1.0.0.zip), extract it, then open `ZelRushLauncher.exe`. The launcher reads the public version catalogue, downloads the selected build, and starts it. An internet connection is needed to download or update a version; installed game versions can be played offline.
+Download [ZelRush Launcher for Windows](https://zelran.github.io/zellrush/ZelRushLauncher-Setup-1.0.0.zip), extract it, then open `ZelRushLauncher.exe`. The launcher reads the public version catalogue, downloads the selected build, and starts it. An internet connection is needed to download or update a version; installed game versions can be played offline.
 
-For a bundled offline copy of the launcher and game, download [ZelRush 1.0.0](https://zelran.github.io/zelrush/ZelRush-1.0-Windows.zip).
+For a bundled offline copy of the launcher and game, download [ZelRush 1.0.0](https://zelran.github.io/zellrush/ZelRush-1.0-Windows.zip).
 
 ## Play on the web
 
-Open the [ZelRush public site](https://zelran.github.io/zelrush/). Choose the browser build under Versions and launch it.
+Open the [ZelRush public site](https://zelran.github.io/zellrush/). Choose the browser build under Versions and launch it.
 
 ## Launcher username
 
@@ -28,4 +28,4 @@ The public download is hosted on GitHub Pages from this repository. Version 1.0.
 
 ## Find the site on Google
 
-The site publishes `robots.txt` and `sitemap.xml` and includes search metadata. Google may take time to crawl and index a new site; indexing and ranking are not guaranteed. To request a crawl sooner, add `https://zelran.github.io/zelrush/` as a URL-prefix property in Google Search Console, verify ownership, then submit `https://zelran.github.io/zelrush/sitemap.xml`.
+The site publishes `robots.txt` and `sitemap.xml` and includes search metadata. Google may take time to crawl and index a new site; indexing and ranking are not guaranteed. To request a crawl sooner, add `https://zelran.github.io/zellrush/` as a URL-prefix property in Google Search Console, verify ownership, then submit `https://zelran.github.io/zellrush/sitemap.xml`.
