@@ -1,0 +1,15 @@
+{
+  "product": "Zell Rush",
+  "channel": "public",
+  "latest": "1.0.0",
+  "versions": [
+    {
+      "version": "1.0.0",
+      "name": "First Light",
+      "url": "./index.html",
+      "platform": "web",
+      "released": "2026-12-15",
+      "notes": "Neon Breach: survie en arène 3D, vagues de drones, Gardien et améliorations."
+    }
+  ]
+}
