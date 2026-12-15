@@ -10,6 +10,14 @@
       "platform": "web",
       "released": "2026-12-15",
       "notes": "Neon Breach: survie en arène 3D, vagues de drones, Gardien et améliorations."
+    },
+    {
+      "version": "1.0.0",
+      "name": "First Light",
+      "download": "https://zelran.github.io/zellrush/ZellRush-1.0-Windows.zip",
+      "platform": "windows",
+      "released": "2026-12-15",
+      "notes": "Build Windows initial."
     }
   ]
 }
