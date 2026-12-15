@@ -1416,6 +1416,7 @@ function applyLang(){trDOM();document.querySelectorAll('[data-l]').forEach(b=>b.
 function setLang(l){LANG=l;try{localStorage.setItem('zelko-lang',l)}catch(e){}applyLang()}
 document.querySelectorAll('[data-l]').forEach(b=>b.addEventListener('click',e=>{e.stopPropagation();setLang(b.dataset.l)}));
 // ===== PNJ, quêtes, nom, classement =====
+try{const launchName=new URLSearchParams(location.search).get('username');if(launchName&&/^[\p{L}\p{N}_-]{3,20}$/u.test(launchName))localStorage.setItem('zelko-name',launchName)}catch(e){}
 var NAME='',NAME_OK=false;try{NAME=localStorage.getItem('zelko-name')||'';NAME_OK=!!NAME}catch(e){}
 function updName(){const u=$('uname'),c=$('nameChip');if(NAME_OK){u.style.display='none';c.style.display='block';$('nameTxt').textContent='👤 '+NAME}else{u.style.display='';c.style.display='none'}}
 $('nameEdit').addEventListener('click',e=>{e.preventDefault();e.stopPropagation();NAME_OK=false;$('uname').value=NAME;updName();$('uname').focus()});
@@ -2707,3 +2708,4 @@ document.body.classList.add('lobbyOn');window.LOBBY_OK=true;sync();
 </script>
 </body>
 </html>
+
