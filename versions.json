@@ -14,10 +14,11 @@
     {
       "version": "1.0.0",
       "name": "FPS original",
-      "download": "https://zelran.github.io/zellrush/ZelRush-1.0-Windows.zip",
+      "download": "https://zelran.github.io/zellrush/ZelRush-1.0-Windows.zip?build=390c69c",
       "platform": "windows",
       "released": "2026-12-15",
       "notes": "Build Windows avec le launcher et le FPS original."
     }
   ]
 }
+
