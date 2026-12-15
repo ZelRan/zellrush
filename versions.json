@@ -5,19 +5,19 @@
   "versions": [
     {
       "version": "1.0.0",
-      "name": "First Light",
-      "url": "./index.html",
+      "name": "FPS original",
+      "url": "./fps.html",
       "platform": "web",
       "released": "2026-12-15",
-      "notes": "Neon Breach: survie en arène 3D, vagues de drones, Gardien et améliorations."
+      "notes": "Jeu FPS 3D original avec Survie, Battle Royale, Parcours et Convoi-Défense."
     },
     {
       "version": "1.0.0",
-      "name": "First Light",
+      "name": "FPS original",
       "download": "https://zelran.github.io/zellrush/ZelRush-1.0-Windows.zip",
       "platform": "windows",
       "released": "2026-12-15",
-      "notes": "Build Windows initial."
+      "notes": "Build Windows avec le launcher et le FPS original."
     }
   ]
 }
