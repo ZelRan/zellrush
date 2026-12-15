@@ -1,21 +1,7 @@
-ZELL RUSH — PRÉPARATION DU SITE PUBLIC
+ZELL RUSH — PUBLIC BUILD 1.0.0
 
-Le dossier ZellRush-Publication est prêt pour un hébergement statique. Il
-contient la page de téléchargement, le launcher/jeu Windows en archive et
-les fichiers du prototype web. Le lien de la page vise l'archive
-ZellRush-1.0-Windows.zip placée au même niveau que index.html.
+Site: https://zelran.github.io/zellrush/
+Windows launcher/game: ZellRush-1.0-Windows.zip
+Source repository: https://github.com/ZelRan/zellrush
 
-PUBLICATION VIA GITHUB PAGES
-1. Connecter un compte GitHub dans Codex.
-2. Créer un dépôt public nommé zellrush (ou choisir un dépôt existant).
-3. Envoyer le contenu de ZellRush-Publication à la racine du dépôt.
-4. Dans Settings > Pages, choisir Deploy from a branch, branche main,
-   dossier /(root), puis enregistrer.
-5. Attendre la fin du déploiement. L'adresse sera
-   https://<nom-du-compte>.github.io/zellrush/.
-
-L'archive ZIP est incluse au dépôt et téléchargeable via le bouton principal.
-Pour publier un nouveau build, ajouter son exécutable dans la nouvelle
-version du package puis mettre à jour l'archive et versions.json.
-
-Aucun dépôt ni site public n'a été créé par cette préparation locale.
+The website and ZIP are published publicly with GitHub Pages. Extract the Windows ZIP and run ZellRushLauncher.exe. The launcher detects versions stored in releases/<version>/ZellRush.exe.
